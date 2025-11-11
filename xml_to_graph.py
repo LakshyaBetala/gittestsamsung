@@ -1,6 +1,6 @@
 """
 Convert XML files (from .gambl conversion) to graphs
-Based on the xmltograph.py script provided
+Parses XML respiratory signal data and generates visualization graphs
 """
 import xml.etree.ElementTree as ET
 import matplotlib.pyplot as plt
