@@ -1,14 +1,16 @@
 # Audio-to-Respiratory Signal Conversion Model
 
-This project implements a deep learning model to convert voice/audio recordings into respiratory signals. The model is trained on paired audio recordings and respiratory signal data collected using Vernier Graphical Analysis.
+A deep learning model that converts voice/audio recordings into respiratory signals using paired audio and respiratory data collected from 200 real-time patients using Vernier Graphical Analysis software.
 
 ## Dataset
 
-This project uses a dataset of **200 patients** with paired audio recordings and respiratory signals. Each patient has:
+This model was trained on a dataset of **200 real-time patients** with paired audio recordings and respiratory signals. Each patient provided:
 
 - **6 respiratory signal files** (`.gambl` format from Vernier Graphical Analysis)
-- **18 audio recordings** (`.wav` or `.m4a` format)
+- **18 audio recordings** (`.wav` or `.m4a` format) recorded using mobile phones, laptops, and earphones
 - **Total**: 24 files per patient
+- **Total Dataset**: 200 patients × 24 files = 4,800 files
+- **Training Pairs**: 3,600 audio-respiratory signal pairs
 
 ### Dataset Structure
 
@@ -53,7 +55,7 @@ pip install -r requirements.txt
 
 ## Training the Model
 
-The model was trained on a dataset of **200 patients** with **3600 data pairs** (audio-respiratory signal pairs).
+The model was trained on a dataset of **200 real-time patients** with **3,600 data pairs** (audio-respiratory signal pairs). Data was collected in real-time from patients reading passages in different positions (sitting/standing) using various recording devices.
 
 ### Basic Training:
 ```bash
@@ -214,12 +216,14 @@ The model is evaluated using:
 
 ## Dataset Information
 
-- **Total Patients**: 200
-- **Data Pairs**: 3600 (audio-respiratory signal pairs)
-- **Data Collection**: Voice recordings using mobile phones, laptops, and earphones
-- **Respiratory Signals**: Collected using Vernier Graphical Analysis software
+- **Total Patients**: 200 real-time patients
+- **Data Pairs**: 3,600 (audio-respiratory signal pairs)
+- **Data Collection**: Real-time voice recordings using mobile phones, laptops, and earphones
+- **Respiratory Signals**: Collected in real-time using Vernier Graphical Analysis software
 - **Positions**: Sitting and standing
 - **Passages**: Bamboo passage (bp), Grandfather passage (gp), Rainbow passage (rp)
+- **Recording Devices**: Mobile phones, laptops, and earphones
+- **Data Quality**: High-quality paired recordings with synchronized audio and respiratory signals
 
 ## License
 

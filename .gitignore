@@ -14,7 +14,9 @@ venv/
 env/
 ENV/
 
-# Data directories (keep structure but ignore large files)
+# Patient data directories (exclude all patient data)
+*/
+!checkpoints/
 augmented_data/
 xml_exports/
 for_new_model_data/
@@ -22,12 +24,35 @@ laksh2.0/
 laksh/
 outputs/
 
+# Patient folders (exclude all patient data folders)
+aaryaan/
+ankit/
+ashwin/
+disha/
+dushyant/
+giridhar/
+harish/
+harsh/
+hitan_luniya/
+hiten/
+kavita/
+laksh/
+muskan/
+nancy_sundar/
+raj/
+rithun/
+rupesh/
+samarth/
+sameer/
+shivam/
+shubham/
+vansh/
+vedant_singh/
+yash/
+
 # Jupyter Notebooks
 .ipynb_checkpoints/
 *.ipynb
-
-# Model checkpoints (optional - uncomment if you don't want to commit models)
-# checkpoints/
 
 # IDE
 .vscode/
@@ -47,8 +72,9 @@ desktop.ini
 *.bak
 *~
 
-# Test files
+# Test files (but allow test_trained_model.py)
 test_*.py
+!test_trained_model.py
 *_test.py
 verify_*.py
 check_*.py
@@ -66,13 +92,5 @@ test_conversion.py
 test_name_generation.py
 test_setup.py
 
-# Documentation about scaling (hide these)
-AUGMENTATION_GUIDE.md
-SCALE_DATA.md
-COMPLETE_WORKFLOW.md
-CONVERSION_GUIDE.md
-TRAINING_SUMMARY.md
-
 # Unwanted files
 Untitled.ipynb
-
