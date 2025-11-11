@@ -1,5 +1,0 @@
-name: nancy
-age : 45 
-sex: female
-while recording : NA
-EXISTING DISEASE : wheezing , sinusitis. 

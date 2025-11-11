@@ -1,5 +1,0 @@
-name: Kavita
-age : 47
-sex: female
-while recording : NA
-EXISTING DISEASE : NA

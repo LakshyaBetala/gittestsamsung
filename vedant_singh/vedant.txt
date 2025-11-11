@@ -1,5 +1,0 @@
-name: vedant singh
-age :19
-sex: male
-while recording: NA
-existing : NA
