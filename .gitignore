@@ -15,8 +15,10 @@ env/
 ENV/
 
 # Patient data directories (exclude all patient data)
+# Exclude all directories except checkpoints
 */
 !checkpoints/
+!checkpoints/**
 augmented_data/
 xml_exports/
 for_new_model_data/
@@ -49,6 +51,15 @@ shubham/
 vansh/
 vedant_singh/
 yash/
+
+# Data files
+*.wav
+*.m4a
+*.gambl
+*.xml
+*.png
+*.txt
+!requirements.txt
 
 # Jupyter Notebooks
 .ipynb_checkpoints/
